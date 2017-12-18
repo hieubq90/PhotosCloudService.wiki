@@ -1,5 +1,5 @@
 # Photos Cloud Service
-**Photos Cloud Service** đơn giản là một service handle upload file media dạng hình ảnh.
+**Photos Cloud Service** đơn giản là một service handle upload hình ảnh viết bằng Go lang.
 
 ## Các chức năng hiện có: **(v0.1.1)**
 1. **Handle Upload image file:**
