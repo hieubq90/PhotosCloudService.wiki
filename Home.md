@@ -1,7 +1,7 @@
 # Photos Cloud Service
 **Photos Cloud Service** đơn giản là một service handle upload hình ảnh viết bằng Go lang.
 
-## Các chức năng hiện có: **(v0.1.1)**
+## Các chức năng hiện có **(v0.1.1)**:
 1. **Handle Upload image file:**
 * Xác định chính xác file_type bằng cách đọc 512 bytes đầu tiên của file.
 * Chỉ cho phép upload file_type  `image/png và image/jpeg`
@@ -16,6 +16,14 @@
 
 ## Tính năng mới dự kiến:
 * Có thẻ thêm chức năng serve_static thư mục chứa file đã upload lên. Nhưng nên sử dụng NGINX để serve static để đạt hiệu năng tốt hơn (phiên bản hiện tại đang sử dụng nginx để serve static)
+
+## Build:
+**Yêu cầu đã setup môi trường Go & cài đặt gb** ([https://getgb.io/](https://getgb.io/))
+```
+git clone [https://github.com/hieubq90/PhotosCloudService](https://github.com/hieubq90/PhotosCloudService) PhotosCloudService
+cd PhotosCloudService/photos_cloud_service
+gb build all
+```
 
 ## Changes log:
 **V0.1.0**:
